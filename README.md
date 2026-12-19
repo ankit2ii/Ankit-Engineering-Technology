@@ -120,17 +120,5 @@ Building and experimenting with limited hardware. Optimising resources is part o
 
 I believe meaningful engineering comes from curiosity, experimentation, consistency and understanding how things actually work.
 
-My goal is to develop real-world skills and create technology that solves practical problems.
-
----
-
-<div align="center">CONNECT WITH ME
-
-""GitHub" (https://img.shields.io/badge/GitHub-ankit2ii-181717?style=for-the-badge&logo=github)" (https://github.com/ankit2ii)
-
-BUILD · EXPERIMENT · INNOVATE
-
-<sub>© Ankit | Engineering & Technology</sub>
-
-</div>
+My goal is to develop real-world
 
