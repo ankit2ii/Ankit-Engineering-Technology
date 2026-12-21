@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title description">
+  <title id="title">Ankit — Engineering by curiosity</title>
+  <desc id="description">A dark terminal-inspired portfolio banner with a lime green accent and a focus panel for Linux, AI and code.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151a15"/>
+      <stop offset="1" stop-color="#090b09"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9ff76"/>
+      <stop offset="1" stop-color="#a8e52b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#c7ff3d" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#c7ff3d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#d8e6d1" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="390" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="390" rx="22" fill="url(#grid)"/>
+  <circle cx="1000" cy="148" r="290" fill="url(#glow)"/>
+  <path d="M24 1H1176a23 23 0 0 1 23 23v4H1v-4A23 23 0 0 1 24 1Z" fill="url(#accent)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="66" y="77" fill="#c7ff3d" font-family="monospace" font-size="12" letter-spacing="3">ENGINEERING · TECHNOLOGY · INNOVATION</text>
+    <text x="62" y="190" fill="#f1f0e9" font-size="94" font-weight="700" letter-spacing="-7">ANKIT</text>
+    <text x="68" y="240" fill="#c7ff3d" font-family="Georgia, serif" font-size="38" font-style="italic">Engineering by curiosity.</text>
+    <text x="68" y="283" fill="#b9beb4" font-size="16">Learning out loud across Linux, AI, electronics and code.</text>
+    <text x="68" y="340" fill="#c7ff3d" font-family="monospace" font-size="11" letter-spacing="2">BUILD  /  EXPERIMENT  /  IMPROVE</text>
+  </g>
+
+  <g transform="translate(720 72)">
+    <rect width="414" height="244" rx="12" fill="#111511" stroke="#e8e6df" stroke-opacity=".22"/>
+    <path d="M0 43h414" stroke="#e8e6df" stroke-opacity=".15"/>
+    <circle cx="22" cy="22" r="4" fill="#ff8057"/>
+    <circle cx="38" cy="22" r="4" fill="#f0c967"/>
+    <circle cx="54" cy="22" r="4" fill="#c7ff3d"/>
+    <text x="78" y="26" fill="#8b9288" font-family="monospace" font-size="11">~/ankit/current-focus</text>
+    <text x="24" y="82" fill="#c7ff3d" font-family="monospace" font-size="12">ankit@arch</text>
+    <text x="24" y="108" fill="#66d9ef" font-family="monospace" font-size="12">❯</text>
+    <text x="44" y="108" fill="#e8e6df" font-family="monospace" font-size="12">curiosity --keep-going</text>
+
+    <g transform="translate(22 137)">
+      <rect width="112" height="83" rx="7" fill="#e8e6df" fill-opacity=".025" stroke="#e8e6df" stroke-opacity=".15"/>
+      <text x="13" y="20" fill="#81887d" font-family="monospace" font-size="9">01 / SYSTEMS</text>
+      <text x="13" y="50" fill="#e8e6df" font-family="Arial, sans-serif" font-size="19" font-weight="700">Linux</text>
+      <text x="13" y="68" fill="#a9afa4" font-family="monospace" font-size="9">Arch · Hyprland</text>
+    </g>
+    <g transform="translate(151 137)">
+      <rect width="112" height="83" rx="7" fill="#e8e6df" fill-opacity=".025" stroke="#e8e6df" stroke-opacity=".15"/>
+      <text x="13" y="20" fill="#81887d" font-family="monospace" font-size="9">02 / IDEAS</text>
+      <text x="13" y="50" fill="#e8e6df" font-family="Arial, sans-serif" font-size="19" font-weight="700">Local AI</text>
+      <text x="13" y="68" fill="#a9afa4" font-family="monospace" font-size="9">Models · Ollama</text>
+    </g>
+    <g transform="translate(280 137)">
+      <rect width="112" height="83" rx="7" fill="#e8e6df" fill-opacity=".025" stroke="#e8e6df" stroke-opacity=".15"/>
+      <text x="13" y="20" fill="#81887d" font-family="monospace" font-size="9">03 / BUILD</text>
+      <text x="13" y="50" fill="#e8e6df" font-family="Arial, sans-serif" font-size="19" font-weight="700">Code</text>
+      <text x="13" y="68" fill="#a9afa4" font-family="monospace" font-size="9">Python · C · Bash</text>
+    </g>
+  </g>
+</svg>
